@@ -1,0 +1,12 @@
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\bin\Debug\net8.0\AplikasiDeteksiSampah.ML.deps.json
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\bin\Debug\net8.0\AplikasiDeteksiSampah.ML.dll
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\bin\Debug\net8.0\AplikasiDeteksiSampah.ML.pdb
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.csproj.AssemblyReference.cache
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.AssemblyInfoInputs.cache
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.AssemblyInfo.cs
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.csproj.CoreCompileInputs.cache
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.dll
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\refint\AplikasiDeteksiSampah.ML.dll
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\AplikasiDeteksiSampah.ML.pdb
+C:\Users\Red\Music\AplikasiDeteksiSampah\AplikasiDeteksiSampah.ML\obj\Debug\net8.0\ref\AplikasiDeteksiSampah.ML.dll
